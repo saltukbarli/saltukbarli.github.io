@@ -9,7 +9,7 @@ h1{margin-bottom:4px}h2{margin-top:36px;border-bottom:1px solid var(--line);padd
 .meta{color:var(--muted)}a{color:var(--accent)}nav a{margin-right:14px}
 </style></head><body>
 <h1>Dock Rush</h1>
-<p class="meta">Son güncelleme / Last updated: 5 Kasım 2026 · November 5, 2026</p>
+<p class="meta">Son güncelleme / Last updated: 22 Kasım 2026 · November 22, 2026</p>
 <nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
 
 <section id="tr">
@@ -17,10 +17,21 @@ h1{margin-bottom:4px}h2{margin-top:36px;border-bottom:1px solid var(--line);padd
 <p>Bu politika, Saltuk Barlı tarafından geliştirilen <b>Dock Rush</b> mobil oyununun ("Oyun") hangi verileri nasıl işlediğini açıklar.</p>
 
 <h3>Hesap ve kişisel bilgiler</h3>
-<p>Oyun hesap açmanızı istemez; adınızı, e-posta adresinizi, telefon numaranızı ya da konumunuzu toplamaz. Profil ekranında yazdığınız kaptan adı, seçtiğiniz portre, rekorlarınız, başarımlarınız ve ayarlarınız yalnızca cihazınızda saklanır, bize gönderilmez. Oyunu silerseniz bu bilgiler de silinir.</p>
+<p>Oyun hesap açmanızı istemez; adınızı, e-posta adresinizi, telefon numaranızı ya da konumunuzu toplamaz. Portreniz, rekorlarınız, başarımlarınız, sikkeleriniz, mağazadan aldığınız süsler ve ayarlarınız yalnızca cihazınızda saklanır. Oyunu silerseniz bu bilgiler de silinir. Çevrimiçi özellikler için sunucumuza giden bilgiler aşağıda yazılıdır.</p>
 
-<h3>Anonim skor istatistikleri</h3>
-<p>Liman kartındaki "oyuncuların skor dağılımı" grafiği için, bir oyun bittiğinde yalnızca hangi limanda, hangi zorlukta ve hangi 10 puanlık skor aralığında bitirdiğiniz sayılır (örneğin "İstanbul, orta, 50–59"). Bu sayım Google Firebase (Cloud Firestore) üzerinde tutulur; sizi tanımlayan herhangi bir kimlik, cihaz numarası ya da ad gönderilmez. Bağlantı sırasında Google, her internet isteğinde olduğu gibi IP adresinizi teknik olarak görebilir.</p>
+<h3>Çevrimiçi özellikler ve sunucumuz</h3>
+<p>Skor dağılımı, sıralama listeleri, arkadaşlarla oda ve 1v1 dereceli maç için oyun, kendi işlettiğimiz sunucuya bağlanır. Sunucu Oracle Cloud Infrastructure üzerinde, Frankfurt'ta (Almanya) çalışır; Oracle yalnızca altyapı sağlayıcısıdır. Sunucuya giden bilgiler:</p>
+<ul>
+<li><b>Rastgele oyuncu kimliği:</b> Oyunun cihazınızda ilk açılışta ürettiği rastgele bir kimlik. Cihaz numaranızla, reklam kimliğinizle ya da başka bir hesapla ilişkili değildir; yalnızca listelerde ve maçlarda sizin kayıtlarınızı birbirine bağlar.</li>
+<li><b>Görünen ad:</b> Listelerde ve maçlarda gösterilen kaptan adı: Game Center'a girdiyseniz oradaki takma adınız, değilse Profil'de yazdığınız kaptan adı, o da yoksa oyunun ürettiği bir kaptan adı (ör. "Barbaros 4821"). Uygunsuz adlar gösterilmez.</li>
+<li><b>Skor dağılımı:</b> Bir oyun bittiğinde hangi limanda, hangi zorlukta ve hangi 10 puanlık skor aralığında bitirdiğiniz sayılır (örneğin "İstanbul, orta, 50–59"). Bu sayım kimliğinizle birlikte saklanmaz.</li>
+<li><b>Sıralama listesi:</b> Her liman ve zorlukta en iyi skorunuz ve görünen adınız.</li>
+<li><b>Oda ve 1v1 maçları:</b> Maç sırasında görünen adınız, skorunuz, kalan hakkınız ve maçı bitirip bitirmediğiniz; 1v1'de dereceniz (ELO), galibiyet, yenilgi ve beraberlik sayınız.</li>
+</ul>
+<p>Sunucu, her internet bağlantısında olduğu gibi IP adresinizi teknik olarak görür; IP adresinizi oyun verilerinizle birlikte saklamayız. Biten oda ve maç kayıtları iki gün sonra silinir; sıralama ve derece kayıtları hizmet sürdükçe tutulur. Sunucunun yedekleri 14 gün saklanır. Oyunun 1.0 sürümü skor dağılımı sayımını Google Firebase (Cloud Firestore) üzerinde tutuyordu; bu sayımlar (kimlik içermez) sunucumuza aktarıldı.</p>
+
+<h3>Game Center</h3>
+<p>iOS'ta Game Center'a girdiyseniz başarımlarınız ve liman skorlarınız Apple'ın Game Center hizmetine gönderilir ve Game Center takma adınız oyunun listelerinde görünen ad olarak kullanılır. Game Center verileri Apple'ın gizlilik politikasına tabidir: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></p>
 
 <h3>Çökme raporları (Sentry)</h3>
 <p>Oyun çökerse ya da bir hata oluşursa, hatayı düzeltebilmemiz için Sentry (Functional Software, Inc.) hizmetine bir hata raporu gönderilir: hatanın teknik ayrıntısı, oyunun sürümü, cihaz modeli ve işletim sistemi sürümü ile oyunun o oturumdaki teknik günlüğü. Rapor sizi tanımlayan bir ad, e-posta ya da hesap bilgisi içermez; IP adresi saklanmaz. Sentry gizlilik politikası: <a href="https://sentry.io/privacy/">sentry.io/privacy</a></p>
@@ -41,7 +52,7 @@ h1{margin-bottom:4px}h2{margin-top:36px;border-bottom:1px solid var(--line);padd
 <p>Oyun genel kitleye yöneliktir ve 13 yaşından küçük çocuklardan bilerek kişisel veri toplamaz.</p>
 
 <h3>Haklarınız</h3>
-<p>Cihazınızda tutulan verileri oyunu silerek kaldırabilirsiniz. Anonim skor sayımları kişiye bağlanamadığı için tek tek silinemez. Reklam verileriyle ilgili haklarınız için Google'ın yukarıdaki sayfalarına başvurabilirsiniz. KVKK ve GDPR kapsamındaki talepleriniz için bize aşağıdaki adresten ulaşabilirsiniz.</p>
+<p>Cihazınızda tutulan verileri oyunu silerek kaldırabilirsiniz. Sunucumuzdaki sıralama ve derece kayıtlarınızın silinmesini istemek için görünen adınızla birlikte aşağıdaki adrese yazmanız yeterlidir; kayıtlarınızı sileriz. Skor dağılımı sayımları kişiye bağlanamadığı için tek tek silinemez. Reklam verileriyle ilgili haklarınız için Google'ın yukarıdaki sayfalarına başvurabilirsiniz. KVKK ve GDPR kapsamındaki talepleriniz için bize aşağıdaki adresten ulaşabilirsiniz.</p>
 
 <h3>Değişiklikler ve iletişim</h3>
 <p>Bu politika güncellenebilir; güncel sürüm her zaman bu sayfadadır. Sorularınız için: <a href="mailto:dockrush.support@gmail.com">dockrush.support@gmail.com</a> · <a href="../support/">Destek</a></p>
@@ -52,10 +63,21 @@ h1{margin-bottom:4px}h2{margin-top:36px;border-bottom:1px solid var(--line);padd
 <p>This policy explains what data the mobile game <b>Dock Rush</b> ("the Game"), developed by Saltuk Barlı, processes and how.</p>
 
 <h3>Accounts and personal information</h3>
-<p>The Game does not require an account and does not collect your name, email address, phone number or location. The captain name you type on the profile screen, your portrait, records, achievements and settings are stored only on your device and are never sent to us. Uninstalling the Game deletes them.</p>
+<p>The Game does not require an account and does not collect your name, email address, phone number or location. Your portrait, records, achievements, coins, decorations bought in the shop and settings are stored only on your device. Uninstalling the Game deletes them. The information sent to our server for online features is described below.</p>
 
-<h3>Anonymous score statistics</h3>
-<p>For the "player score distribution" chart on the port card, when a game ends the Game only counts which port, which difficulty and which 10-point score range you finished in (for example "Istanbul, medium, 50–59"). These counts are stored on Google Firebase (Cloud Firestore); no identifier, device ID or name is sent. As with any internet request, Google can technically see your IP address during the connection.</p>
+<h3>Online features and our server</h3>
+<p>For the score distribution, leaderboards, rooms with friends and 1v1 ranked matches, the Game connects to a server we operate ourselves. The server runs on Oracle Cloud Infrastructure in Frankfurt, Germany; Oracle only provides the infrastructure. Information sent to the server:</p>
+<ul>
+<li><b>Random player ID:</b> A random identifier the Game creates on your device at first launch. It is not linked to your device ID, advertising ID or any other account; it only links your own entries in leaderboards and matches.</li>
+<li><b>Display name:</b> The captain name shown in leaderboards and matches: your Game Center alias if you are signed in, otherwise the captain name you typed on the profile screen, otherwise a captain name generated by the Game (e.g. "Barbaros 4821"). Inappropriate names are not shown.</li>
+<li><b>Score distribution:</b> When a game ends, the Game counts which port, which difficulty and which 10-point score range you finished in (for example "Istanbul, medium, 50–59"). This count is not stored with your ID.</li>
+<li><b>Leaderboards:</b> Your best score for each port and difficulty, with your display name.</li>
+<li><b>Rooms and 1v1 matches:</b> During a match, your display name, score, remaining lives and whether you have finished; in 1v1, your rating (ELO) and your number of wins, losses and draws.</li>
+</ul>
+<p>As with any internet connection, the server can technically see your IP address; we do not store your IP address with your game data. Finished room and match records are deleted after two days; leaderboard and rating records are kept while the service runs. Server backups are kept for 14 days. Version 1.0 of the Game stored the score distribution counts on Google Firebase (Cloud Firestore); these counts (which contain no identifier) have been moved to our server.</p>
+
+<h3>Game Center</h3>
+<p>On iOS, if you are signed in to Game Center, your achievements and port scores are sent to Apple's Game Center and your Game Center alias is used as your display name in the Game's leaderboards. Game Center data is governed by Apple's privacy policy: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></p>
 
 <h3>Crash reports (Sentry)</h3>
 <p>If the Game crashes or an error occurs, an error report is sent to Sentry (Functional Software, Inc.) so we can fix it: technical details of the error, the game version, device model and operating system version, and the Game's technical log for that session. The report contains no name, email or account information that identifies you; IP addresses are not stored. Sentry privacy policy: <a href="https://sentry.io/privacy/">sentry.io/privacy</a></p>
@@ -76,7 +98,7 @@ h1{margin-bottom:4px}h2{margin-top:36px;border-bottom:1px solid var(--line);padd
 <p>The Game is intended for a general audience and does not knowingly collect personal data from children under 13.</p>
 
 <h3>Your rights</h3>
-<p>You can remove data stored on your device by uninstalling the Game. Anonymous score counts cannot be linked to a person and therefore cannot be deleted individually. For rights regarding advertising data, see Google's pages above. For GDPR requests, contact us at the address below.</p>
+<p>You can remove data stored on your device by uninstalling the Game. To have your leaderboard and rating records on our server deleted, email us at the address below with your display name and we will delete them. Score distribution counts cannot be linked to a person and therefore cannot be deleted individually. For rights regarding advertising data, see Google's pages above. For GDPR requests, contact us at the address below.</p>
 
 <h3>Changes and contact</h3>
 <p>This policy may be updated; the current version is always on this page. Questions: <a href="mailto:dockrush.support@gmail.com">dockrush.support@gmail.com</a> · <a href="../support/">Support</a></p>
